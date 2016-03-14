@@ -1,0 +1,1 @@
+[兰雷明的博客](http://http://www.cnblogs.com/lanleiming)
