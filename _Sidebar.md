@@ -1,1 +1,1 @@
-[兰雷明的博客](http://http://www.cnblogs.com/lanleiming)
+<a href="http://www.cnblogs.com/lanleiming">兰雷明的博客</a>
